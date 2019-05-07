@@ -13,10 +13,13 @@
     conda update --all
     python -m pip install --upgrade pip wheel setuptools
 
-[[↬](https://stackoverflow.com/a/45197778)]
+[[↬1](https://stackoverflow.com/a/45197778)]
 
 ## Installing Kivy and Buildozer
 
+    python -m pip install docutils pygments pypiwin32 kivy.deps.sdl2 kivy.deps.glew
+    python -m pip install kivy
+
 …
 
-[[↬](https://github.com/klondikemarlen/Dimension/wiki/Installing-Kivy-on-Windows-10)]
+[[↬1](https://kivy.org/doc/stable/installation/installation-windows.html)] [[↬2](https://github.com/klondikemarlen/Dimension/wiki/Installing-Kivy-on-Windows-10)]
